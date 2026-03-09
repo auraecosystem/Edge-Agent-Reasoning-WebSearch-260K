@@ -12,6 +12,8 @@ task_categories:
 - any-to-any
 tags:
 - text
+- 3d
+- image
 - synthetic
 - agentic
 - reasoning
