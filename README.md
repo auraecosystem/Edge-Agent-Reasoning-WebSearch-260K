@@ -21,6 +21,7 @@ tags:
 - system-2
 - chain-of-thought
 - web-search
+- document
 - edge-ai
 - tool-use
 - software
