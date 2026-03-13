@@ -10,6 +10,7 @@ task_categories:
 - text-generation
 - question-answering
 - any-to-any
+- robotics
 tags:
 - text
 - 3d
@@ -46,7 +47,6 @@ tags:
 - pandas
 - polars
 - dask
-- robotics
 dataset_info:
   features:
   - name: batch_index_id
