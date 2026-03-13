@@ -46,6 +46,7 @@ tags:
 - pandas
 - polars
 - dask
+- robotics
 dataset_info:
   features:
   - name: batch_index_id
