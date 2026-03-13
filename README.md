@@ -73,8 +73,7 @@ configs:
 
 # Edge Agent Reasoning WebSearch 260K
 
-## Abstract
-
+## AURA
 The **Edge-Agent-Reasoning-WebSearch-260K** dataset is a massive, synthetically expert-engineered corpus of **over 700 Million tokens**, designed to train small, local models (SLMs) and edge-deployed agents in advanced problem deconstruction and self-aware reasoning.
 
 Rather than training a model to execute instructions directly—which often leads to hallucinations when context is missing—this dataset trains a model to act as a **preparatory router** or **System 2 thinking agent**. When presented with a complex, domain-specific instruction, the agent's job is to systematically break down the request, identify its own knowledge gaps, formulate specific ambiguities, and construct expert-level web search queries. This preparatory reasoning equips a secondary, more capable frontier model with the exact verified context needed to execute the final task flawlessly.
@@ -109,7 +108,9 @@ In distributed agentic architectures, delegating raw user instructions directly 
 - **Prompt Interception:** Training classifiers to intercept poorly constructed or ambiguous user prompts and demand clarification before consuming expensive API credits.
 
 
-## The 5-Stage Reasoning Structure
+:The 5-Stage Reasoning Structure:
+
+(https://github.com/Web4application/Aura_Full_Project.xlsl)
 
 Every row in the dataset contains a dense, 2,000 to 5,000-word reasoning trajectory (`agent_reasoning`). This structure is designed to simulate the internal deliberation of an expert actively planning a complex technical task, ensuring the model output is grounded in self-awareness, factual verification, and deep contextual understanding.
 
